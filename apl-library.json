@@ -1,0 +1,20 @@
+{
+  "name": "langchain_neo4j",
+  "package": "langchain-neo4j",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_neo4j للغة APL",
+  "description": "مكتبة langchain_neo4j للغة APL. كلمات عربية للغة APL تلف حزمة langchain_neo4j.",
+  "entry": "langchain_neo4j_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-neo4j"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_neo4j"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_neo4j"
+}
