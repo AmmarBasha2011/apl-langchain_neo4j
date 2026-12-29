@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة langchain_neo4j للغة APL
 
 مكتبة langchain_neo4j للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langchain_neo4j`.
